@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="文/韩宝龙" />
+  <title>单词故事：为什么没有‘e’就崩溃了，有趣的rout和route</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">单词故事：为什么没有‘e’就崩溃了，有趣的rout和route</h1>
+<p class="author">文/韩宝龙</p>
+<p class="date">2026年12月2日 09时55分11秒</p>
+</header>
+<h1 id="单词故事">单词故事</h1>
+<p>在英语里，有一对词长得像双胞胎，声音一模一样，但一个指向回家的路，一个指向无家可归。</p>
+<p>它们是 route（路线）和 rout（溃败）。</p>
+<p>差一个字母 <em>e</em>。有 <em>e</em> 的时候，你跟着导航走；没有
+<em>e</em> 的时候，你跟着恐惧跑。</p>
+<hr />
+<h2 id="同一个父亲">同一个父亲</h2>
+<p>两千年前，拉丁语里有个动词 rumpere，意思是“打破”。</p>
+<p>一块石头被打破，碎片飞出去——这是“打散”。<br />
+一条路被开辟出来，泥土向两边翻开——这是“打通”。</p>
+<p>同一个动作，看向人群，你看到了溃散的军队（rout）；<br />
+看向大地，你看到了延伸的道路（route）。</p>
+<p>Rout 和 route
+是同一个父亲的两个儿子，一个继承了破坏，一个继承了建设。</p>
+<hr />
+<h2 id="拼写上的分家">拼写上的“分家”</h2>
+<p>在中古英语里，它们本来都写作 route，靠上下文猜意思。到了 16
+世纪，人们觉得这样太容易闹误会——你说“敌军沿着 route
+跑了”，到底是沿着路跑了，还是溃败了？</p>
+<p>于是英语做了一个决定：把“溃败”的那个去掉一个字母 <em>e</em>，写成
+rout。“路线”的保留原样。</p>
+<p>从此，rout 成了“缺了一个 e 的 route”——仿佛那个字母 <em>e</em>
+代表着秩序和方向，一旦被拿掉，剩下的就只有混乱和逃命。</p>
+<hr />
+<h2 id="在滑铁卢的相遇">在滑铁卢的相遇</h2>
+<p>1815 年 6 月 18
+日，这两个词在比利时的一个小镇上演了最戏剧性的重逢。</p>
+<p>布吕歇尔元帅在林尼战败后，选择了一条艰难但正确的
+route（路线）——绕过法军主力，向滑铁卢方向强行军。这条路让他赶上了决战，扭转了欧洲的命运。</p>
+<p>而拿破仑呢？当他看到普鲁士军队从侧翼森林里涌出来时，他的帝国瞬间陷入了
+rout（溃败）。法军扔掉火枪、撕掉肩章、堵住通往沙勒罗瓦的道路——<strong>那条路本来是他们的
+route，现在却成了他们 rout 的见证。</strong></p>
+<p>对布吕歇尔来说是 route，对拿破仑来说是
+rout。同一个词根，同一个战场，同一条路，只是少了那个字母
+<em>e</em>。</p>
+<hr />
+<h2 id="一个字母的距离">一个字母的距离</h2>
+<p>所以你看，route 和 rout 之间只隔着一个字母 <em>e</em>。<br />
+这个 <em>e</em> 代表着什么呢？也许是“exit
+plan”（逃生方案），也许是“expectation”（预期），也许是“everything is
+under control”（一切尽在掌握）。</p>
+<p>当你有 <em>e</em> 的时候，你还有方向。<br />
+当你失去 <em>e</em> 的时候，你就只剩下溃散。</p>
+<p>有 e 是路线，没 e 是溃败。<br />
+一个字母之差，天堂和地狱。</p>
+下次你在导航上输入 route 的时候，不妨想一想：要是少打那个
+<em>e</em>，你的人生会不会也跟着崩溃？
+<hr>
+<center>
+<a href="/3place/bcsjen">返回首页</a> <a
+href="/3place/bcsjen/coread.html">参与同读</a> <a
+href="/3place/bcsjen/mingju.html">本书名句</a> <a
+href="/3place/bcsjen/memo.html">本书注解</a> <a
+href="/3place/bcsjen/index_rich.html">丰富目录</a> <a
+href="/3place/bcsjen/index_readcal.html">同读日历</a> <a
+href="/3place/bcsjen/index_timeline.html">时间线</a> <a
+href="/3place/bcsjen/index_books.html">引用书籍</a> <a
+href="/3place/bcsjen/index_words.html">使用字频</a>
+<div id="wx_pic" style="margin:0 auto;display:none;">
+<img src='/img/logo.png'/>
+</div>
+<a href="/3place/bcsjen/hash/">HASH5</a>
+</center>
+<hr>
+<center>
+<img src="/img/thanks.jpg" width="50%" height="50%">
+</center>
+<script src="https://giscus.app/client.js"
+        data-repo="hbaolong/hbaolong.github.io"
+        data-repo-id="R_kgDOLetDQg"
+        data-category="General"
+        data-category-id="DIC_kwDOLetDQs4CfLEl"
+        data-mapping="url"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="1"
+        data-input-position="top"
+        data-theme="preferred_color_scheme"
+        data-lang="zh-CN"
+        crossorigin="anonymous"
+        async>
+</script>
+</body>
+</html>
