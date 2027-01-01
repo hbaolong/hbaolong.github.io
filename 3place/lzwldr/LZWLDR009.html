@@ -1,0 +1,1578 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="hbaolong@vip.qq.com" />
+  <title>来自未来的人EN:6 A Theory of Games</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">来自未来的人EN:6 A Theory of Games</h1>
+<p class="author">hbaolong@vip.qq.com</p>
+</header>
+<center>
+<a href="/3place/lzwldr">返回首页</a> <a
+href="/3place/lzwldr/coread.html">参与同读</a> <a
+href="/3place/lzwldr/mingju.html">本书名句</a> <a
+href="/3place/lzwldr/memo.html">本书注解</a> <a
+href="/3place/lzwldr/index_rich.html">丰富目录</a> <a
+href="/3place/lzwldr/index_readcal.html">同读日历</a> <a
+href="/3place/lzwldr/index_timeline.html">时间线</a> <a
+href="/3place/lzwldr/index_books.html">引用书籍</a> <a
+href="/3place/lzwldr/index_words.html">使用字频</a>
+<div id="wx_pic" style="margin:0 auto;display:none;">
+<img src='/img/logo.png'/>
+</div>
+</center>
+<h4 id="a-theory-of-games">6 A Theory of Games</h4>
+<h6 id="生词占比-17.81-2579-14481">生词占比： 17.81% = 2579 : 14481</h6>
+<p>Perking up the dismal science</p>
+<p>‘Omar Little: I got the shotgun. You got the briefcase. It’s all in
+the game, though, right?’</p>
+<p>From The Wire, 2003</p>
+<p>Von Neumann was rational. At times some may have thought him too
+rational. Perhaps this is best illustrated by the child custody
+arrangements that he and his first wife Mariette came up with for their
+daughter, Marina, when she was just two years old. The two agreed that
+until the age of twelve, Marina would live with her mother and spend
+holidays with her father. After that, when she was ‘approaching the age
+of reason’, Marina would live with her father to receive the benefit of
+his genius.1</p>
+<p>‘It was a thoughtful and well-intentioned agreement,’ Marina says in
+her memoirs, ’but they were too inexperienced to realize that
+adolescence is often the stage in life farthest removed from the age of
+reason.’2</p>
+<p>Her father’s letters, Marina notes, often reflected his ‘lifelong
+desire to impose order and rationality on an inherently disorderly and
+irrational world’.3 Game theory sprang from von Neumann’s urge to find
+neat mathematical solutions to knotty real-world problems during one of
+the most ‘disorderly and irrational’ periods in human history. The
+answers of game theory sometimes seem cold, unconventional, shorn of the
+complexities of human emotion – but effective, nonetheless. Marina,
+incidentally, grew up to become a noted economist, and the first woman
+to serve on the President’s Council of Economic Advisers, so perhaps the
+same could be said of the von Neumanns’ custody arrangements.</p>
+<p>What is game theory about? Not what you might expect. Von Neumann
+once mentioned the term to the mathematician Jacob Bronowski in a London
+cab during the war. Bronowski wrote about the conversation in The Ascent
+of Man:</p>
+<p>And I naturally said to him, since I am an enthusiastic chess player,
+‘You mean, the theory of games like chess?’ ‘No, no,’ he said. ‘Chess is
+not a game. Chess is a well-defined form of computation. You may not be
+able to work out the answers, but in theory there must be a solution, a
+right procedure in any position. Now real games,’ he said, ’are not like
+that at all. Real life is not like that. Real life consists of bluffing,
+of little tactics of deception, of asking yourself what is the other man
+going to think I mean to do. And that is what games are about in my
+theory.4</p>
+<p>Von Neumann was not the first to analyse conflicts in this way.
+Though chess does not feature much in modern game theory textbooks for
+the reasons he described, it was the game of kings that first seems to
+have inspired mathematicians in Germany and Austria-Hungary to theorize
+about the psychology of conflict. Von Neumann was among them. He may not
+have been an exceptional player but when he moved to Zurich in 1925, he
+immediately joined the city’s famous chess club, one of the oldest in
+the world.5</p>
+<p>Foremost among the great chess strategists was the legendary Prussian
+player Emanuel Lasker, who was the world champion for twenty-seven years
+from 1894. Lasker’s first love was mathematics, which he studied at
+Berlin, Heidelberg and Göttingen, where David Hilbert took him under his
+wing. Despite Hilbert’s patronage and a string of impressive papers,
+Lasker struggled to get a permanent position in Germany because he was
+Jewish. After temporary lectureships in Manchester and New Orleans, he
+began to earn a living by playing chess and pursued mathematics in his
+spare time.</p>
+<p>Lasker became famous for shunning textbook moves, making risky plays
+and throwing his opponents into confusion. Psychology was central to his
+game: Lasker did not play chess, it was said, so much as the man in
+front of him.6 ‘He who relies solely upon tactics that he can wholly
+comprehend’, he warned, ’is liable, in the course of time, to weaken his
+imagination.’7</p>
+<p>Lasker drew parallels between chess, war and the struggles of
+economic and social life. The task of the perfect strategist, he argued,
+is to gain the upper hand with as little effort as possible.8 In the
+closing chapter of his Manual of Chess, published in 1925, Lasker
+expressed his desire for a new mathematics for resolving conflicts. His
+mentor, Hilbert, was at the height of his powers, and the dream of
+axiomatizing mathematics and the sciences was still alive in the hearts
+of his followers. Why not, Lasker reasoned, also a rigorous theory of
+human cooperation and dissent?</p>
+<p>‘The science of contest’, Lasker predicted, ‘will progress
+irresistibly, as soon as its first modest success has been scored.’
+Institutes dedicated to the new discipline would ‘breed teachers capable
+of elevating the multitude from its terrible dilettantism’ in matters of
+negotiation, transforming politics completely, and ‘aid the progress and
+the happiness of all humankind’. Ultimately, he writes, their aim would
+be to render war obsolete by providing rational methods for reaching
+agreements.9 Some have suggested game theory was the product of cynical
+minds. One could argue that, on the contrary, at the root of the
+discipline was the naive hope that mathematics could help forge lasting
+peace.</p>
+<p>In 1925, the tools to realize Lasker’s grandiose ambitions were not
+available. The first decisive step towards a ‘science of contest’ would
+be taken towards the end of the following year. On 7 December 1926, von
+Neumann unveiled his proof of the minimax theorem to mathematicians at
+Göttingen. Published in 1928, the paper expounding his proof, On the
+Theory of Parlour Games,10 would firmly establish game theory as a
+discipline, framing human cooperation and conflict in truly mathematical
+terms.</p>
+<p>Von Neumann had been interested in the scientific principles
+underlying games and toys since childhood. Among the knickknacks on his
+desk were a glass tube filled with soap bubbles and a spinner. ‘Watching
+the changing pattern of the soap bubbles after he shook the glass tube,
+he contemplated the effect of surface tension in making them obey the
+law of entropy; noting where the pointer on the wooden disk landed on
+spin after spin stimulated his ideas about the laws of probability,’
+says Marina. ’Had LEGOs been available at the time, he might have built
+a model of his computer from them.’11</p>
+<p>Von Neumann had already helped some of his Hungarian colleagues with
+their papers on the mathematics of chess strategy. As one of Hilbert’s
+protégés he was still under the great mathematician’s spell and
+harboured the dream of extending the axiomatic method to fuzzy sciences
+like psychology. He was naturally drawn to the mathematical study of
+games.</p>
+<p>Von Neumann begins his minimax paper by stripping a game of strategy
+to its bare essentials. Consider a card game such as rummy. Each player
+is dealt a hand and on each round must decide what cards to play. That
+decision is based on the cards they hold and whatever cards have been
+laid down by any preceding players. If they can’t play, they draw from
+the deck, and the turn passes to the next player. The game ends when a
+player has managed to discard all their hand as melds, at which point
+the losing players score the cards remaining in their hands.</p>
+<p>Losing none of the vital aspects of the game (except the fun), this
+can be boiled down to a series of events, some of which depend entirely
+on chance (von Neumann calls these ‘draws’) and others which ‘depend on
+the free decision’ of the players (he calls these events ‘steps’). At
+the end of the game, each of the players receive a payout (points or
+money), which is dependent on the outcome of all draws and steps. ‘How
+must one of the participants … play in order to achieve a most
+advantageous result?’ von Neumann asks. ‘We shall try to investigate the
+effects which the players have on each other, the consequences of the
+fact (so typical of all social happenings!) that each player influences
+the results of all other players, even though he is only interested in
+his own.’</p>
+<p>No player has complete control over their payout because they can
+neither determine the results of the ‘draws’ nor the ‘steps’ taken by
+other participants. Von Neumann demonstrates that in mathematical terms
+the ‘draws’ do not matter: the effects of chance can be accounted for by
+modifying the strategies available and the size of the players’ payouts.
+Ultimately, a game can be represented simply as the choice by each
+player of a single strategy (effectively an amalgam of all the
+strategies they play in the game), followed by a calculation of their
+respective payouts that accounts for everyone’s choices (and which
+factors in their luck).</p>
+<p>Von Neumann could not get any further with multi-player games, so he
+switched to thinking about a situation with just two opponents whose
+individual payouts sum to zero. ‘It is not enough to succeed. Others
+must fail,’ Iris Murdoch once wrote. Von Neumann coined the term
+‘zero-sum’ to describe such games of total conflict, in which one
+person’s loss is the other’s gain. One indication of the influence of
+game theory is that ‘zero-sum’ has now passed into the vernacular.</p>
+<p>In von Neumann’s paper, the players, S1 and S2, each choose a
+strategy, x and y, without knowing what the other has chosen. At the end
+of the game, player S1 gains an amount g, which depends on x and y.
+Conversely, player S2 loses the same amount, g, because the game is
+zero-sum. Von Neumann imagined a tug-of-war between the two sides: ‘It
+is easy to picture the forces struggling with each other in such a
+two-person game,’ he says. ’The value of g(x,y) is being tugged at from
+two sides, by S1 who wants to maximize it, and by S2 who wants to
+minimize it. S1 controls the variable x, S2 the variable y. What will
+happen?’12</p>
+<p>Imagine that we bend the rules of the game and allow the two players
+to know in advance the strategy their opponent will play. Von Neumann’s
+game theory assumes that all players are perfectly rational.13 The most
+rational strategy for S2 to play is the one which ensures player S1’s
+payoff is as small as possible. But player S1 is brutally rational too
+and, knowing that S2 is a grasping individual, S1 will play the strategy
+guaranteed to secure her the maximum possible payoff if, as she expects,
+S2 will play to cut any gains from her strategy to the bone. Player S2’s
+effort to minimize his maximum loss is the ‘minimax’ strategy. It is the
+best player S2 can do in a somewhat paranoiac world where it is certain
+that the other player will assume the worst about you. The best player
+S1 can do is known as the ‘maximin’ strategy, which will secure her the
+maximum possible payoff, assuming her opponent will not willingly lose
+any more than he absolutely must. Von Neumann set out to prove that
+every two-player zero-sum game similarly has a ‘solution’. That is, a
+strategy for each player that guarantees the best outcome given they are
+up against a rational player who is exclusively out for themselves
+too.</p>
+<p>A very simple illustration of a game of this sort is the classic
+cake-cutting conundrum: a hapless parent facing the prospect of dividing
+a cake between two rival siblings decides to let one sibling cut the
+cake and the other choose the piece they want. The first sibling, if she
+is behaving as rationally as game theory requires, will pursue the
+maximin strategy of cutting the cake as evenly as possible – she
+predicts her sibling will choose the bigger piece, so she wants to
+maximize the minimum amount of cake she’ll be left with. The second
+sibling’s minimax strategy is (in this elementary example) obvious:
+choose the bigger piece.</p>
+<p>In this game, the minimax and maximin coincide: the best possible
+outcomes for both the cutter and chooser in the face of a smart, selfish
+sibling are the same half-cake, give or take a few crumbs. This is
+called a ‘saddle point’, akin to a mountain pass that is both the
+highest point reached by the path cutting through the range and the
+lowest point of the valley rising to either side.</p>
+<p>Most two-person, zero-sum games are far more complex than
+cake-cutting, and many do not have saddle points. What von Neumann was
+proposing to prove was far from self-evident. In fact, another early
+pioneer of game theory, the French mathematician Émile Borel, had
+concluded that there was no general solution to the problem.14 Borel
+wrote several papers on game theory in the early 1920s, and his
+definition of the ‘best strategy’ was the same as von Neumann’s – the
+choice made by a perfectly rational player who wants to win or lose as
+much or as little as possible. Despite demonstrating that solutions
+existed in two-person games where there were only three or five
+strategies to choose from, Borel was sceptical that there could be
+optimal solutions in all cases.</p>
+<p>Borel’s papers on the subject were not widely known until 1953, when
+his compatriot Maurice Fréchet had them translated into English by
+mathematician Leonard Savage.15 In an accompanying commentary, Fréchet
+argued Borel was the ‘initiator’ of the field.16</p>
+<p>When von Neumann learned of the claim, he was furious. ‘He phoned me
+from someplace like Los Alamos, very angry,’ Savage recalled. ‘He wrote
+a criticism of these papers in English. The criticism was not angry. It
+was characteristic of him that the criticism was written with good
+manners.’ Von Neumann, who would never forget being beaten to the punch
+by Birkhoff and Gödel, was in no mood to give up his claim to being game
+theory’s inventor. He had not seen Borel’s papers when he was
+formulating his proof, von Neumann said in his response. If he had, the
+effect would have been ‘primarily discouraging’.17 ‘Throughout the
+period in question I thought there was nothing worth publishing until
+the “minimax theorem” was proved,’ he added. ‘As far as I can see, there
+could be no theory of games on these bases without that theorem. By
+surmising, as he did, the incorrectness of that theorem, Borel actually
+surmised the impossibility of the theory as we now know it.’</p>
+<p>Outside France, von Neumann’s 1928 minimax paper is today recognized
+as the founding work of game theory. The key to that proof are ‘mixed
+strategies’, a concept he later illustrated with another simple
+two-person zero-sum game called ‘Matching Pennies’. Two players each
+with a penny secretly turn the coin to show either heads or tails. One
+player wins both pennies if they match; the other if they do not. There
+is no saddle point: you either win or lose a penny and there is no ‘best
+strategy’ anyone can adopt before knowing the other person’s choice.
+Putting aside the objection that anyone actually forced to play the game
+would be quickly overwhelmed by boredom, there is an obvious ‘winning’
+strategy for Matching Pennies: play heads or tails at random. This
+‘mixed strategy’ allows players to break even in the long run. A ‘pure
+strategy’ of picking either heads or tails consistently invites a canny
+opponent to take advantage of your naivety.</p>
+<p>Israel Halperin, von Neumann’s only doctoral student, called him a
+‘magician’. ‘He took what was given and simply forced the conclusions
+logically out of it, whether it was algebra, geometry, or whatever,’
+Halperin said. ‘He had some way of forcing out the results that made him
+different from the rest of the people.’18 Hungarian mathematician Rózsa
+Péter’s assessment of his powers is more unsettling. ‘Other
+mathematicians prove what they can,’ she declared, ’von Neumann proves
+what he wants.’19</p>
+<p>Von Neumann’s minimax proof is in this vein; he bulldozes his way
+through six pages of dense algebra to reach his conclusion that every
+two-person zero-sum game has a solution that is either a pure or mixed
+strategy.</p>
+<p>Many familiar games require a player to use a mixed strategy to win.
+As every cardsharp knows, an element of unpredictability keeps opponents
+off-balance. Von Neumann, recognizing the implications of his work,
+finishes his paper with a flourish: ‘The agreement of the mathematical
+results with the empirically known rules of successful gambling, for
+example, the necessity of bluffing in poker, can be considered as
+experimental confirmation of our theory.’</p>
+<p>Game theory is now best known as a branch of economics but von
+Neumann only considers the connection briefly in his 1928 paper. ‘Any
+event,’ von Neumann says, ‘may be regarded as a game of strategy if one
+looks at the effect it has on the participants.’ He describes this
+interplay between players as the ‘principal problem of classical
+economics’. ‘How,’ he muses, ‘is the absolutely selfish “homo
+economicus” going to act under given external circumstances?’</p>
+<p>Von Neumann would not return to this question for more than a decade.
+There would be no major developments in game theory until he did. In the
+meantime, he found other economic avenues to explore. In 1932, von
+Neumann gave a half-hour seminar at Princeton entitled ‘On Certain
+Equations of Economics and a Generalization of Brouwer’s Fixed-Point
+Theorem’. He delivered the unscripted talk in German, and though most
+present could be expected to have understood him, von Neumann’s
+machine-gun delivery accompanied by his usual habit of wiping the
+blackboard clean before anyone could catch up with him probably
+explained why his thoughts did not immediately reach a wider audience.
+He was asked to deliver the seminar again in Vienna four years later,
+and this time he wrote it up. The dense, nine-page paper was published
+in 1937 as part of the proceedings of the colloquium.20 In 1945, his
+friend the left-wing Hungarian economist Nicholas Kaldor (born Miklós
+Káldor and later Baron Kaldor) arranged for the paper to be translated
+into English.21 ‘Johnny agreed to this,’ said Kaldor. ‘Indeed he was
+grateful for any effort that would enable his model to reach a wider
+audience as he was much too preoccupied with whatever he was working on
+at the moment (I think it may have been the computer).’22 Von Neumann
+returned his corrections from Los Alamos. He was, as Kaldor had guessed,
+working on ‘something else’.</p>
+<p>Von Neumann’s ‘Expanding Economy Model’, as it is now known, shows
+that an economy will ‘naturally’ reach a maximum growth rate – a
+‘dynamic equilibrium’ driven by cycles of production, consumption and
+decay. In von Neumann’s model, when the equilibrium is reached, all
+goods are produced as cheaply and as abundantly as possible. Older
+models had tended to assume that an equilibrium existed; von Neumann
+proved that one arose as a direct consequence of his axioms, including
+the assumption that an infinite supply of labour was available, for
+instance, and ‘all income in excess of necessities of life will be
+reinvested’.</p>
+<p>Von Neumann’s proof exploited a powerful result from the field of
+topology, discovered by Bertus Brouwer, the same mathematician who had
+irked Hilbert so with ‘intuitionism’. Brouwer’s ‘fixed-point theorem’
+states that, for certain mathematical functions, at least one result
+output by the function is the same as the number that is put in at the
+start. Plot the function on a graph, and at these special ‘fixed points’
+the x and y coordinates will be the same.23</p>
+<p>One way to visualize Brouwer’s topological proof of this is to
+imagine superposing two maps with different scales that both depict the
+same place. As long as the smaller map is placed inside the larger one,
+there will be at least one point where a pin pushed through both would
+pierce the same geographical point – no matter what the relative
+orientations of the two maps.</p>
+<p>Von Neumann stressed that his model was not a detailed simulation of
+a real economy but a crude metaphor. He felt the discipline of economics
+was not ready for a more concrete treatment. ‘Economics, as a science,
+is only a few hundred years old,’ he explained later.</p>
+<p>The natural sciences were more than a millennium old when the first
+really important progress was made … methods in economic science are not
+worse than they were in other fields. But we will still require a great
+deal of research to develop the essential concepts – the really usable
+ideas.24</p>
+<p>Privately, he was less diplomatic. ‘If these books are unearthed
+sometime a few hundred years hence, people will not believe that they
+were written in our time,’ von Neumann confided to a friend in 1947,
+referring to some of the discipline’s most lauded contemporary works.
+’Rather they will think that they are about contemporary with Newton, so
+primitive is their mathematics. Economics is simply still a million
+miles away from the state in which an advanced science is, such as
+physics.’25</p>
+<p>Brouwer’s fixed-point theorem. Imagine laying one map on top of
+another larger map of the same place. One point will always overlap.</p>
+<p>Predictably, most economists found von Neumann’s translated paper
+impenetrable. The old guard regarded his use of a topological theorem to
+prove the central result a bizarre mathematical affectation. Some
+thought von Neumann was advocating a slave economy, with endless labour
+available for subsistence-level pay. He was not – though one implication
+of his model is that precipitous wage rises will retard economic growth
+and depress wages in the longer term. Others criticized some of the
+model’s unrealistic premises. The English mathematical economist David
+Champernowne, who did understand the paper, praised ‘the elegance of the
+mathematical solution of a highly generalised problem in theoretical
+economics’ but noted the ‘extremely artificial assumptions’ that were
+necessary to derive the result.</p>
+<p>Despite the generally frosty reception, ‘A Model of General Economic
+Equilibrium’ sparked a revolution. Mathematicians, inspired by von
+Neumann’s achievement, poured into economics and began applying fresh
+methods to the dismal science. By the 1950s, the subject was
+transformed. Fixed-point theorems were used to prove key results in
+economics – including in von Neumann’s own game theory by a young
+upstart called John Nash. A half-dozen Nobel laureates are reckoned to
+have been influenced by the work.26 Among them were Kenneth Arrow and
+Gérard Debreu, who were awarded the prize (in 1972 and 1983
+respectively) for their work on the theory of general equilibrium, which
+models the workings of a free-market economy. A half-century after von
+Neumann’s Princeton seminar, the historian Roy Weintraub described his
+paper as ‘the single most important article in mathematical
+economics’.27</p>
+<p>But as was his way, von Neumann had moved on long before anyone
+really recognized its significance. A year before the translated paper
+appeared, he produced Theory of Games and Economic Behavior, the book
+that would forever change the social sciences and profoundly influence
+economic and political decision-making from the 1950s to the present
+day. What made him return to game theory after his minimax proof of 1928
+was the encouragement of a new friend – the German economist Oskar
+Morgenstern.</p>
+<p>Morgenstern was an oddball. Tall and imperious, he rode through
+Princeton on horseback, immaculately attired in a business suit. He was
+born on 24 January 1902 in Görlitz, then in the Prussian province of
+Silesia, but grew up in Austria. His mother was the illegitimate
+daughter of German Emperor Frederick III and after he moved to the
+United States, Morgenstern proudly kept a portrait of his grandfather,
+the Kaiser, hanging in his home.28</p>
+<p>At school, he shared the nationalist passions of his peers. ‘What
+would the world be without the German people and its achievements!’ he
+wrote to a friend, adding more sinisterly, ’All the foreign dirt which
+will wipe out healthy ideas, has to be removed with violence.’29</p>
+<p>Morgenstern was not a very able mathematician and he learned no more
+of the subject during his degree in political science at the University
+of Vienna. He was initially drawn into the orbit of conservative thinker
+Othmar Spann, whose lectures were wildly popular with students. Spann
+argued that in a capitalist democracy the downtrodden masses would
+inevitably vote in socialist regimes. His solution was a strong,
+authoritarian state, a conclusion eagerly embraced by the nascent
+fascist parties of Europe. Spann sang the praises of Hitler and
+eventually joined the Nazi Party.</p>
+<p>Eventually, Spann’s rhetoric lost its hold on Morgenstern, who
+discovered principally through the Jewish economist Ludwig von Mises the
+classical liberalism of the Austrian School. Mises’s belief in the power
+of free markets put him at odds with other Jewish professors, who were
+mostly left-leaning progressives. Without their support, Mises was
+unable to overcome the general antipathy of the gentile faculty and
+never secured a tenured position. He was still extraordinarily
+influential.</p>
+<p>Among those who flocked to the private seminars Mises held in his
+office was future Nobel laureate Friedrich Hayek, whose criticisms of
+central planning and socialism would inspire economic liberalizers like
+Margret Thatcher, Ronald Reagan – and Chilean dictator Augusto Pinochet.
+Morgenstern attended the ‘Mises Seminars’ for many years, though he
+complained in his diary that he was ‘uncomfortable’ as ‘the only pure
+Aryan (out of 8!)’ and deplored the ‘unpleasant discussion in this
+arrogant circle of Jews’.30</p>
+<p>In 1925, the twenty-three-year-old Morgenstern submitted his doctoral
+thesis. He had impressed the professors at the university sufficiently
+that they helped him secure a Rockefeller-funded fellowship, and over
+the next three years Morgenstern would travel to Britain, the United
+States, France and Italy. In England, he was most impressed by the
+statistician Francis Edgeworth, who had recently retired as the Drummond
+Professor of Political Economy at Oxford University. As a result, after
+many years of indifference, Morgenstern developed a newfound respect for
+mathematics. ‘In Germany,’ Morgenstern wrote after Edgeworth’s death the
+following year, ‘every beginner believes … that he should create
+entirely “new” foundations and a completely new methodology. In England,
+however, the use of mathematics is more common than elsewhere, a further
+circumstance to frighten away dilettantes who are only half interested
+in economics.’</p>
+<p>During his fellowship, Morgenstern developed an interest in the ebb
+and flow of business cycles. After stints with experts at Harvard and
+Columbia, Morgenstern made the subject the focus of his habilitation
+thesis, which would earn him the right to teach and become a tenured
+professor. The professors in America had sought to explain booms and
+busts by careful analysis of economic statistics with the eventual goal
+of anticipating downturns. But what Morgenstern had learned about
+mathematics made him pessimistic. His dissertation was a sustained
+attack on economic forecasting, which he argued was impossible. When his
+screed was published in 1928, contemporary reviews were hostile. ‘One
+feels’, said one, ‘that Dr. Morgenstern has here given us what, despite
+his declared intention, can be described only as a satire.’ After the
+Wall Street crash the following year, Morgenstern’s stock rose as share
+prices tumbled.</p>
+<p>The crux of Morgenstern’s argument was that any prediction would be
+acted on by businesses and by the general public, and their collective
+responses would invalidate it. Any updated forecast would be dogged by
+the same problem. Morgenstern recognized this cycle of guess and
+counter-guess at work in ‘The Final Problem’, a Sherlock Holmes story,
+in which Arthur Conan Doyle’s shrewd detective is being pursued by his
+mortal enemy, Professor James Moriarty, who will certainly kill Holmes
+if he can catch him:</p>
+<p>An analogy would be appropriate here, which is at the same time quite
+amusing: as Sherlock Holmes, chased by his enemy Moriarty, leaves from
+London to Dover with a train which stops at an intermediate station, he
+gets off the train instead of going on to Dover. He saw Moriarty at the
+train station and, considering him very intelligent, expected that
+Moriarty would take the faster train, to await him in Dover. This
+anticipation of Holmes turned out to be right. But what if Moriarty had
+been even more intelligent and had considered Holmes’ capacities even
+greater, and therefore had predicted Holmes’ action? Then he [Moriarty]
+would obviously only have gone to the intermediate station. Again Holmes
+would have calculated that, and therefore would have chosen Dover. Thus,
+Moriarty would have acted differently. And from so much thinking, there
+would have come no action, or the less intelligent one would have handed
+himself to the other at Victoria Station because all the fleeing would
+have been unnecessary. Examples of that kind could be taken from
+everywhere. Chess, strategy, etc., but there one needs to have special
+knowledge, which simply makes the examples more difficult.31</p>
+<p>Morgenstern continued to write about this conundrum, criticizing
+other economists for failing to account for this infinite regress in
+their theories. But he got no further with tackling the problem himself.
+In the mid-1930s, when he was presenting related work, a mathematician
+told him that a certain John von Neumann had dealt with exactly this
+issue in a 1928 paper on the theory of games.32 Morgenstern’s interest
+was piqued but not enough to wade through von Neumann’s minimax proof.
+He was by this time director of the Austrian Trade Cycle Institute in
+Vienna, a post he had shared with Hayek from 1928 until 1931, when Hayek
+moved to the London School of Economics.</p>
+<p>In January 1938, Morgenstern took a leave of absence to lecture in
+the United States at the invitation of the Carnegie Endowment for
+International Peace. He left his deputy, Reinhard Kamitz, in charge. On
+12 March, German troops marched into Austria, and Kamitz (who would
+serve as an Austrian finance minister after the war) cheerfully appeared
+at the institute in full Nazi regalia. Morgenstern was deemed
+‘politically unbearable’ and summarily dismissed from his job. The
+Anschluss appears to have cured Morgenstern of his anti-Semitism. The
+snide jibes aimed at Jews largely disappear from his diaries after 1938.
+His own family in Austria were forced to prove their Aryan ancestry
+(which they did, back to the 1500s).</p>
+<p>Informed that, probably thanks to Kamitz, he was on the Gestapo’s
+blacklist, Morgenstern decided not to return to Austria. He received job
+offers from a number of universities but accepted a lectureship at
+Princeton. This was partly in the hope of meeting von Neumann. Mostly,
+he wanted to use the post as a beachhead to schmooze his way to ‘the
+double income etc. and no worries’33 of a professorship at the nearby
+IAS. ‘If I only had a position at the Institute,’ he grumbled.34</p>
+<p>Morgenstern found Princeton to be much as Einstein had described it
+five years earlier; ‘a quaint and ceremonious village of puny demigods
+on stilts’.35 He soon scandalized polite society by marrying a beautiful
+redheaded bank teller named Dorothy Young, some fifteen years younger
+than he was. Soon after the university term began that year, he met von
+Neumann.</p>
+<p>Morgenstern and von Neumann.</p>
+<p>‘It is curious,’ Morgenstern noted,</p>
+<p>that years later neither of us could ever remember where we met the
+first time, but we did remember where we met the second time: I gave an
+after-luncheon talk on the 1st of February 1939 on business cycles at
+the Nassau Club, and he was there with Niels Bohr, Oswald Veblen, and
+others. Both he and Bohr invited me that afternoon for tea at Fine Hall,
+and we sat several hours talking about games and experiments. This was
+the first time that we had a talk on games, and the occasion was
+heightened by Bohr’s presence. The disturbance of experiments by the
+observer was, of course, one of the famous problems raised by Niels Bohr
+for quantum mechanics.36</p>
+<p>Bohr was drawing a parallel between the perturbations caused by the
+interactions of economic actors and the collapse of the wave function.
+Von Neumann’s seemingly divergent interests had a funny habit of
+colliding with each other in interesting ways.</p>
+<p>Morgenstern continued to ingratiate himself with the IAS faculty and
+with the physicists and mathematicians in particular. His
+dissatisfaction with Princeton only grew with the comparison. ‘There is
+a spark missing in the department,’ he complained. ’It’s too
+provincial.’37 Worse luck, his manoeuvring would never win him the prize
+he craved: Morgenstern stayed at Princeton until he retired in 1970. He
+did, however, successfully make a friend of von Neumann.</p>
+<p>Morgenstern was soon obsessively seeking von Neumann’s opinions on
+his work and craved the mathematician’s approval. He was pleased that
+von Neumann shared his disdain for contemporary economics. The
+discipline needed ‘to introduce new thought forms’, Morgenstern wrote.38
+As to what these might be, Morgenstern had not a clue. ‘The bad thing
+for me is that I see all this, and feel that it is necessary, but
+suspect darkly that it escapes me,’ he lamented. ’All this probably
+because I never had the necessary wide mathematical training.
+Sad.’39</p>
+<p>The pair soon realized they had common ground. Morgenstern’s
+‘unsolvable’ problem of a seemingly endless chain of reasoning was
+exactly the sort of question that might be addressed by game theory.
+Could something useful be gleaned about the response of millions of
+economic actors by assuming they were all out for number one? If so, the
+circularity of guess and counter-guess might be made to converge on a
+set of optimal strategies for all players.</p>
+<p>The question reignited von Neumann’s interest in game theory. He had
+after all solved the problem for two-person games: in the example of
+cake-division, a forecast of the outcome would not alter either
+sibling’s choice of strategy. Von Neumann began thinking about extending
+his theory to encompass games with any number of players. Halperin, who
+called on von Neumann several times a week during the summer of 1940,
+found him completely engrossed in his task. Sometimes von Neumann would
+talk to him non-stop for an hour and a half, says Halperin, but at other
+times ‘he would stand apart, deep in thought, his brown eyes staring
+into space, his lips moving silently and rapidly, and at such times no
+one ventured to disturb him’.40</p>
+<p>Morgenstern too had started a paper introducing economists to game
+theory. When von Neumann suggested they write it together, he was
+delighted. ‘Have started a treatise with Johnny about games,’ wrote
+Morgenstern on 12 July 1941. ‘What fun. We will probably get it finished
+before September.’41 He imagined the final product would be a ‘pamphlet
+of about 100 pages’. But what followed, said Morgenstern, was a ‘period
+of the most intensive work I’ve ever known’. Von Neumann was busily
+zigzagging the country, answering the call of America’s military
+bigwigs. ‘As soon as he got in,’ Klári notes, ’he called Oskar and then
+they would spend the better half of the night writing the book.’42</p>
+<p>Morgenstern’s unhappiness over the state of economics and his weak
+grip on mathematics grew. ‘I neither can nor wish to let go of set
+theory,’ he confided to his diary. ‘I was an idiot not to have studied
+math even as a sideline at the University of Vienna, instead of this
+silly philosophy, which took so much of my time and of which so little
+is left.’ He was in thrall to von Neumann’s genius – and unsettled by
+it. ‘Johnny called me; he likes my manuscript … I am very happy about
+this,’ he wrote the same day, adding: ’He is working continuously
+without a break; it is nearly eerie.’43</p>
+<p>Weeks lengthened into months. Morgenstern, unable to contribute
+meaningfully to any of the technical aspects of the burgeoning theory,
+stimulated economic discussions and served as a foil to von Neumann by
+asking interesting questions.44 Tired of seeing the two men locked in
+seemingly perpetual collaboration, Klári, who collected ornamental
+elephants, declared she would have nothing more to do with the book
+unless it featured one. Her pachyderm duly appears under section 8.3 in
+a set-theoretic diagram, hiding in plain sight.</p>
+<p>Even Princeton University Press, cowed by the book’s growing length,
+threatened to pull the plug on the project. In April 1943, however, the
+‘pamphlet’ was finished: 1,200 pages of typescript were finally
+despatched to the publisher, landing with a thump on the editor’s
+desk.</p>
+<p>Morgenstern’s principal contribution to the volume was the
+introduction – which would become the most widely read part of Theory of
+Games. By the time he wrote it, he was thoroughly disillusioned with his
+discipline. ‘Economists simply don’t know what science means,’ he
+complained privately. ‘I am quite disgusted with all of this garbage.’45
+John Maynard Keynes, whose thinking shaped government policy the world
+over for much of the twentieth century, was ‘one of the biggest
+charlatans who has ever appeared on the economic scene’, said
+Morgenstern. ‘And everybody is on their belly before him.’</p>
+<p>How do you hide an elephant? From Theory of Games.</p>
+<p>Morgenstern strikes a more civil note in his introduction, but the
+message is much the same: the emperor has no clothes. Theory of Games
+opens with a damning assessment of the economics of the time. The social
+problems that economists were eager to address had not been formulated
+precisely enough to be analysed mathematically. The behaviour of
+individuals had been neglected altogether, even though their decisions
+in aggregate swayed the economy – just as the motion of molecules
+determine the bulk properties of a gas.</p>
+<p>In part, the lack of meaningful progress in economics was due to a
+dearth of data. Newtonian mechanics, which revolutionized physics in the
+seventeenth century, was built on systematic observations made by
+astronomers over several millennia. ‘Nothing of this sort has occurred
+in economic science,’ says Theory of Games. Sweeping generalizations had
+been made on the basis of very little evidence. Mathematics had been
+used as window dressing to disguise the perilously weak foundations on
+which the discipline stood. ‘Economists frequently point to much larger,
+more ‘burning’ questions, and brush everything aside which prevents them
+from making statements about these,’ the book continues. ‘The experience
+of more advanced sciences, for example physics, indicates that this
+impatience merely delays progress.’ The modest goal of Theory of Games
+was to begin addressing these shortcomings by capturing the simplest
+forms of interaction in rigorous mathematical terms. After this
+provocative opening followed more than 600 pages of dense explication of
+proofs drawn from set theory and functional analysis, written mainly by
+von Neumann.</p>
+<p>Theory of Games opens by considering the case of an individual pitted
+against nature – a ‘Robinson Crusoe’ economy. With no one else around to
+get in his way, Crusoe can satisfy any of his desires that his desert
+island allows. If he adores coconuts, he is in luck. Cravings for filet
+mignon or Beethoven’s Fifth will probably have to go unsatisfied. This
+is an easy mathematical problem to solve: a matter of fulfilling
+Crusoe’s desires to whatever extent his island allows. In game theory,
+the situation is akin to a single-player game like patience. Crusoe’s
+choice of strategy will be determined by whatever resources are
+available to him on the island, just as a patience player’s most
+effective strategy will depend on the order of cards in the deck.</p>
+<p>What if another person, Friday, arrives on Crusoe’s island? Then the
+problem of obtaining some optimal outcome is very different.
+Unfortunately, this is no longer a simple matter of maximizing each
+person’s desires within the constraints of the island’s resources. Once
+any overlap at all between their needs exists, there is immediately a
+conflict of interests. ‘This is certainly no maximum problem but a
+peculiar and disconcerting mixture of several conflicting maximum
+problems,’ von Neumann and Morgenstern note.</p>
+<p>The tools of classical mathematics, such as calculus, are of no use
+in this situation, they explain, shocking many economists, who were only
+just catching up with the use of calculus in their field. ‘A
+particularly striking expression of the popular misunderstanding about
+this pseudo-maximum problem,’ the pair continue, ‘is the famous
+statement according to which the purpose of social effort is the
+‘greatest possible good for the greatest possible number.’ A guiding
+principle cannot be formulated by the requirement of maximizing two (or
+more) functions at once.’</p>
+<p>The correct approach, of course, is that of game theory. Von Neumann
+explains that he will first thoroughly explore two-player zero-sum
+games, then generalize the theory to cover games with any number of
+players in which the payoffs do not necessarily sum to zero.</p>
+<p>First, however, any theory that claims to be able to identify a
+person’s ‘best’ strategy needs a simple way to quantify their likes and
+dislikes. An entrepreneur’s goals can be easily measured in terms of
+costs and profit. But there is more to life than money, and the arena of
+game theory includes any situation where conflict can arise.</p>
+<p>The orthodoxy in economics was that preferences could not be measured
+and put on a numerical scale but only ranked. When Morgenstern told him
+this, von Neumann quickly invented a revolutionary theory that allowed
+an individual’s likes and dislikes to be assigned a number on a
+‘happiness’ or utility scale, just as a thermometer reading gives the
+temperature of a bowl of soup. ‘I recall vividly,’ says Morgenstern,
+‘how Johnny rose from our table when we had set down the axioms and
+called out in astonishment: ‘Ja hat denn das niemand gesehen?’ (‘But
+didn’t anyone see that?’)46 Apparently, no one had.</p>
+<p>First, von Neumann says, we have to accept ‘the picture of an
+individual whose system of preferences is all-embracing and complete’;
+that is, given a choice between any two events or objects, the person in
+question is always able to choose the one which they prefer (e.g. would
+you prefer to go to the cinema or to watch TV and get a takeaway?).
+Furthermore, let’s say that not only can they choose decisively between
+two different options, they can choose between combinations of events,
+e.g. we’ve left it a little late to go to the cinema, so there’s a 50
+per cent chance we might miss the film, in which case we will definitely
+go bowling instead. Or we could just get takeaway …</p>
+<p>As long as these modest assumptions hold, von Neumann says, one can
+calculate utility scores (the conventional units are utils). To
+calibrate a utility scale, pick a pair of events.47 One must be your
+most feared calamity – assign this a utility score of 0 utils. The other
+is the most marvellous experience you can realistically imagine – give
+this a score of 100 utils. This is akin to using the freezing and
+boiling points of water to calibrate a Celsius thermometer.48</p>
+<p>Imagine now that it is your birthday, and your favourite person has
+organized a wonderful party with lots of presents, jelly and ice cream
+and a huge chocolate cake. Hey presto! John von Neumann appears in a
+puff of smoke. He is in one of his devilish moods and has a proposition
+for you. Instead of your birthday party, you can have a lottery ticket
+that will give you a chance of winning your 100-util vision of heaven.
+The downside is if you lose, you will instantly be condemned to living
+out your nightmare. The question is what would the probability of
+winning have to be before you are willing to accept von Neumann’s offer?
+If the ticket would need to give you a 75 per cent chance of winning
+then your birthday party is worth × 100 = 75 utils. A more risk-averse
+person might need a ticket with a 98 per cent chance of winning the big
+prize before they would trade. The party would therefore be worth 98
+utils to them.</p>
+<p>Von Neumann can now define what ‘rational’ means in the context of
+the theory. He proposes that a player is behaving rationally if he
+adopts a strategy in any situation that ultimately serves to maximize
+his gains against other rational players. This payoff, von Neumann
+explains, ‘is, of course, presumed to be a minimum; he may get more if
+the others make mistakes (behave irrationally)’. A description of
+‘rational behaviour’ then boils down to ‘a complete set of rules’ that
+tells a participant how to play in every situation that may arise in the
+game to achieve this aim.49 This simplifies the mathematics enormously
+because, thanks to utility theory, everything a player strives for is
+summarized by a single number.</p>
+<p>Von Neumann had achieved the supposedly impossible – a rigorous way
+to assign numbers to nebulous human desires and predilections. ‘To this
+day the most important theory in the social sciences’ was how Nobel
+laureate Daniel Kahneman described von Neumann’s accomplishment in 2011,
+more than sixty years after Theory of Games first appeared.50 The
+influence of utility theory and the notion of the rational calculating
+individual that is at its heart would quickly reach far beyond the ivory
+tower.</p>
+<p>Armed with utility theory, von Neumann begins his analysis of
+two-player games. Some such games are simple enough to allow all
+rational moves to be specified completely. The best strategy for noughts
+and crosses (tic-tac-toe) is easy enough to work out – the rules of
+optimal play can be written down on a single sheet of paper. As most
+kids quickly realize, if both players make only optimal moves, the game
+inevitably ends in a draw.</p>
+<p>Von Neumann gives two ways to represent games which are still used by
+game theorists today: the ‘extensive’ form and the ‘normalized’ form.
+Both are equivalent, and von Neumann advises using whichever is most
+convenient for the problem at hand.</p>
+<p>The extensive form resembles a tree. Each move is a branch point
+called a node. The branches radiating out from each node are possible
+moves. At the end of each branch is a leaf, corresponding to the final
+outcome of the game. If someone is bored enough on a wet afternoon, they
+might be able to draw the complete diagram for tic-tac-toe. The shortest
+branches will be five moves long – the minimum number of moves the first
+player needs to win. The longest can only be nine nodes long: the game
+must end at this juncture because the grid is full.</p>
+<p>The tree for chess, however, gets very cluttered very quickly. After
+three moves, the pieces on the board can be in one of 121 million
+different possible configurations. Between helping to invent the design
+principles of digital circuits and modern information theory, American
+mathematician Claude Shannon calculated that there are at least 10120
+possible games of chess – comfortably more than the number of elementary
+particles in the universe.</p>
+<p>Von Neumann and Morgenstern’s illustration of the extensive form of a
+game.</p>
+<p>Von Neumann called chess and tic-tac-toe games of ‘perfect
+information’ – all the moves in the game are visible to both players. He
+showed that all two-player, zero-sum games of perfect information have a
+‘solution’ – as long as the game does not go on for ever.51 Tic-tac-toe
+obviously fulfils the criterion. Less obviously, chess does too, because
+there are various rules that end a game in a tie: if neither player has
+enough pieces left on the board to checkmate, for example, or if the
+same position occurs three times.</p>
+<p>All games of perfect information must end in a win or a draw, and,
+crucially, there is always only one optimal move for each player at each
+node of the game tree. Von Neumann’s proof of this proposition used the
+method of ‘backward induction’, a mathematical process akin to starting
+at the ends of each branch and pruning away ‘irrational’ moves until one
+reaches the trunk of the tree.</p>
+<p>Start, for example, at a leaf that shows the game ended in victory
+for white. Work backwards node by node and cut away any branches that
+result from white moves that end in a tie or loss for white. If a white
+move results in an earlier white victory then prune off the longer
+branch. Eventually this will reveal the optimal path to white victory.
+Next, examine all the nodes along this branch which were black moves. If
+any of these end in a draw or win for black, the branch you were on was
+not an optimal path for white at all: lop it off. Imagine doing this for
+every single leaf on the chess tree. What is left is how chess would be
+played by two rational players. The game would be completely determined
+from beginning to end. ‘This shows,’ says von Neumann, ‘that if the
+theory of Chess were really fully known there would be nothing left to
+play.’</p>
+<p>When von Neumann told Bronowski in the back of a London taxi that
+‘chess is not a game’ he meant exactly this: that a computer could be
+programmed to find this ‘perfect’ game. Chess aficionados can rest easy,
+though. No machine on Earth is close to powerful enough to carry out the
+task. No one even knows if a completely rational game of chess ends in a
+win for white or a draw. There is a small – but finite – chance,
+however, that someone, somewhere, perhaps sitting in their living room
+wearing a dressing gown, has already played it.</p>
+<p>The extensive form of a game can get messy. The normalized form (now
+also known as the ‘strategic’ or ‘normal’ form) presents a game’s
+payoffs (utility scores) as a table. Von Neumann gives several examples.
+The normalized form of Matching Pennies looks like this:</p>
+<p>The normalized form of Matching Pennies, with payoffs shown for the
+player who wins when both pennies match.</p>
+<p>Other games which at first glance look nothing like Matching Pennies
+may on closer inspection be two-player zero-sum games. To demonstrate
+this, von Neumann solves Morgenstern’s ‘impossible’ problem from Conan
+Doyle. He finds optimal strategies for Holmes and Moriarty, and the
+chance of the detective making good his escape.</p>
+<p>Von Neumann assigns Moriarty 100 utils for catching and killing
+Holmes at either Dover or Canterbury. Holmes making good his escape to
+the Continent results in a loss of 50 utils for Moriarty. Should Holmes
+evade Moriarty by getting off at Canterbury because Moriarty took the
+fast train to Dover, it is a tie, because Holmes has failed to reach the
+Continent, and the chase goes on.</p>
+<p>Moriarty’s payoff table.</p>
+<p>Going to Canterbury carries the risk of incurring the worst payoff of
+-50, because Holmes gets clean away. On any particular day, Moriarty
+will prefer to go to Dover. If he favours Dover too predictably,
+however, Holmes will out-guess him and get off the train at Canterbury.
+So Moriarty must keep Canterbury in the mix of options.</p>
+<p>Moriarty’s optimal strategy is to take the fast train to Dover with a
+probability of 60 per cent. He should get off at Canterbury with only a
+40 per cent probability. That way, Moriarty’s average payoff is the same
+(40 utils), whatever Holmes chooses to do.52 Holmes’s strategy is the
+reverse: get out at Canterbury with a likelihood of 60 per cent,
+otherwise stay on the train until Dover.</p>
+<p>In ‘The Final Problem’, Holmes alights at Canterbury, hiding behind
+luggage as Moriarty roars past on a special train to Dover. Both had
+taken the most probable course described in von Neumann’s analysis, but
+the odds were actually stacked in Moriarty’s favour. With von Neumann’s
+assumptions, ‘Sherlock Holmes is as good as 48% dead when his train
+pulls out from Victoria Station’ – and he has only a 16 per cent chance
+of making a clean getaway. With his supposedly ‘insoluble’ problem
+neatly solved, a chastened Morgenstern recants his earlier pessimism in
+a footnote.</p>
+<p>Von Neumann had promised that a game-theoretic analysis of poker
+would follow his 1928 paper. Now, some fifteen or so years later, he
+provides one. Poker is a game of imperfect information. In many ways, it
+is the game of imperfect information. That a player does not know what
+cards other participants are holding is what makes the game fun and
+exciting at all. An optimal strategy for poker must embrace this
+uncertainty. The key to winning, as anyone who has played the game
+knows, is the art (and science) of bluffing: betting high with bad
+hands.</p>
+<p>‘It was Von Neumann’s analysis of Poker that made me into a game
+theorist,’ says Ken Binmore, who helped design auctions used to sell off
+unused radio bandwidth to telecoms companies in Britain.</p>
+<p>I knew that good Poker players bluff a lot, but I just didn’t believe
+that it could be optimal to bluff as much as Von Neumann claimed. I
+should have known better than to doubt the master! After much painful
+calculation, I not only had to admit that he was right, but found myself
+hopelessly hooked on game theory ever after.53</p>
+<p>Von Neumann considers a two-player poker game to keep things simple.
+A third of the way into his book, he has only discussed two-player
+zero-sum games. There are 2,598,960 combinations of the five-card hand
+each player starts out with, so von Neumann abstracts away that
+complication by saying each player is given a number instead – let’s say
+between 0 and 100 (1–99). All numbers are equally likely to be dealt, so
+if one player is dealt a 66 then she will correctly assume that she is
+about two times more likely to have a higher card than her
+opponent.54</p>
+<p>Poker comes in many flavours. In ‘draw’ variants, for example, a
+player can exchange some of the cards in his hand for others, and there
+are several rounds of bidding. Von Neumann dispenses with these
+complexities too. In his toy model, there will only be two bids allowed:
+high (£H, i.e. for an amount H pounds) or low (£L), and only one round
+of betting. The game is ‘risky’ if the ‘high’ bid is much greater than
+the ‘low’ bid.</p>
+<p>The two players make their initial bids simultaneously (again
+deviating from real poker, where one player goes first), then compare
+their bids. If both players have bid high or low, they compare ‘cards’,
+and the player with the stronger ‘hand’ receives £H or £L. If both
+players were dealt the same number, then they keep their bets. If their
+bids are different, then the player with the low bid has a choice. She
+can ‘pass’, only paying the other player £L, and neither player’s hands
+are revealed. Or she can ‘see’ by changing her bid to ‘high’, at which
+point the players compare hands as if they had both bid ‘high’ in the
+first place.</p>
+<p>Those are all the rules there are to von Neumann’s version of poker,
+and they are sufficient to explain the logic of bluffing. He determines
+the minimax strategy for both players is, naturally, to bid high with a
+good hand. The threshold beyond which they should always bid high is
+determined by the relative sizes of the high and low stakes. If the high
+bet is twice the low, then anything above 50 warrants the bigger stake;
+if it is three times higher, then above 66; four times, and betting high
+is only recommended for a card above 75. The pattern is clear: better
+cards are required in ‘riskier’ games (i.e. those in which the high bid
+is much greater than the low) to bid high.55</p>
+<p>Von Neumann then considers what players should do if they draw a card
+with a value below the threshold. In these cases, he finds that while
+the players should bid low most of the time, they should throw in an
+occasional high bid. How often players should bid high with a weak hand
+is again dependent on the ratio of high to low stakes. For 2, 3 and 4
+times, players should bid high with probability a third, a quarter and a
+fifth, respectively.56 These are nothing other than the bluffs of real
+poker.</p>
+<p>‘Due to the extreme simplifications which we applied to Poker for the
+purpose of this discussion, “Bluffing” comes up in a very rudimentary
+form only; but the symptoms are nevertheless unmistakable,’ von Neumann
+says.</p>
+<p>Optimal Strategy for von Neumann’s poker. High stake is three times
+value of low stake in this example.</p>
+<p>Bluffing, however, may serve one of two purposes. A high bid with a
+weak hand may fool an opponent into believing the player holds a strong
+hand, inducing her to pass. Or a bluff’s primary objective could be to
+keep an opponent guessing whether a player’s high bid necessarily means
+she holds a strong hand. If someone only bids high with good cards,
+their opponent will quickly learn to pass – reducing their winnings.</p>
+<p>Von Neumann demonstrates that the latter is the better explanation: a
+failure to bluff does not lead to heavy losses if the opposing player
+sticks to the optimal strategy (the hands they would have won with bad
+cards are balanced by the hands they would have lost when their opponent
+calls their bluff). However, a smart opponent will quickly depart from
+their ‘optimal’ strategy by passing whenever the non-bluffing player
+bids high and throwing in more bluffs themselves. As Binmore says, ’The
+point of bluffing is not so much that you might win with a bad hand, as
+that you want to encourage the opposition to bet with middle-range hands
+when you have a good hand.’57</p>
+<p>Poker rounds off von Neumann’s exhaustive treatment of zero-sum
+two-person games. He had laid down the axioms of game theory and given
+formal definitions of terms such as ‘game’ and ‘strategy’. He also
+offered a proof of his minimax theorem, which was much more elementary
+than the original of 1928. In 1938, Jean Ville, a student of Émile
+Borel, had published a simple algebraic proof of minimax. After
+Morgenstern chanced upon Ville’s work in the IAS library, he alerted von
+Neumann, who made Ville’s proof simpler still. For the remainder of
+Theory of Games, von Neumann tries to extend his results to games with
+any number of players and to situations where there is the possibility
+of mutual benefit. Here he flounders. Much of what was to come in game
+theory after von Neumann and Morgenstern’s monumental book would be
+forged by those rushing to fill the void.</p>
+<p>The approach to multi-player and non-zero sum games set out in Theory
+of Games entails finding tricks to reduce them to the zero-sum
+two-person case. Since von Neumann’s minimax theorem guarantees that
+every such game has a rational solution, he thought that analysing these
+‘fake’ two-player games would reveal the best strategy for each
+side.</p>
+<p>Von Neumann starts by considering a three-player game of strategy. He
+reasons that, rather than go it alone, the players would try to team up
+to edge out one of their opponents. Anyone who has played a
+three-cornered game of Monopoly or Settlers of Catan will have noticed
+such scheming occurs quite naturally, with barely a word needing to be
+said. ‘Every man for himself’ quickly becomes a joint effort by the two
+weaker players to prevent the player who has taken an early lead from
+winning outright. How early in the game this unholy alliance forms and
+how long it lasts helps to decide who wins and who loses.</p>
+<p>Monopoly or Catan are far too complex to be useful models for a
+three-player game. Von Neumann instead invents a simple ‘game’ in which
+the only object is for two players to form a ‘couple’, leaving the third
+player out in the cold. Each player secretly writes down the name of one
+other player, and then all three reveal their choices. If two players
+have chosen each other, they get half a point each, and the third loses
+a point. Otherwise no one gets anything. A rational player quickly
+grasps that the only way to win is to negotiate ‘off-stage’ before the
+match starts and strike a deal. Even this pointless-seeming game raises
+interesting questions that also crop up in everyday life. For instance,
+how does anyone know that a promise will be kept? If the promise is
+actually more like a contract, then what mechanisms are necessary to
+enforce it? ‘It is quite instructive,’ says von Neumann, ‘to observe how
+the rules of the game are absolutely fair, but the conduct of the
+players will necessarily not be.’ In fact, he says, the negotiations
+themselves could be treated as a game – which is what some later
+theorists did.</p>
+<p>In Theory of Games, von Neumann adds complexities to his model game.
+Instead of an even split between the players successfully forming a
+coalition, one player of the three insists on getting more; and anyone
+partnering with her gets less. This ‘greedy’ player will, of course,
+never be able to form a coalition unless she agrees to forgo her extra
+slice of the pie; the other two will always pair off to maximize their
+payouts.</p>
+<p>Likewise, if two players now get some extra fraction of the payout in
+a coalition with the third, they will lose interest in pairing up with
+each other and instead start bidding for player three’s cooperation.
+Logically, a ‘couple’ will form only when one of the two supposedly
+advantaged players compensates player three fully. With a system of
+compensation (bribes?) and bidding in place, von Neumann is able to
+determine the mathematical conditions under which players form
+coalitions or all decide to play solo. In the latter case, each player
+gets a payoff dependent on the strategies chosen by themselves and the
+two others. If, on the other hand, a coalition forms, von Neumann showed
+that the situation can be treated as a two-person zero-sum game, with
+the accomplices treated as a single ‘player’ versus the remaining
+participant.</p>
+<p>So far, so good. There are, however, some cracks appearing in the
+analysis. With three players, the theory identifies three possible
+coalitions.58 Von Neumann has limited his theory to a ‘static’ one-off
+game. Otherwise, there would be nothing to prevent a bloody
+Game-of-Thrones-style cycle of alliance and treachery that continued
+indefinitely.59 Still, despite this constraint, the theory has little to
+say about which of the three possible coalitions will actually form. Von
+Neumann is forced to acknowledge that in many circumstances there may
+not be a stable, unique solution to a game at all. Hardly the complete
+description of rational play that the early pages of Theory of Games had
+promised. Von Neumann and Morgenstern try to mitigate this by arguing
+that in the ‘real world’ a particular coalition might be stable because
+of what they referred to as the ‘established order of society’ – the
+dominant cultural norms of a particular time or place. If
+‘discrimination’ is tolerated, even rampantly unfair solutions are
+permissible, they say. At one extreme, for instance, if negotiating with
+one player is taboo, then only one coalition can form. With these
+caveats, von Neumann declares the zero-sum three-person game solved.</p>
+<p>The complexity of the four-person game means von Neumann is forced to
+concentrate on a number of special cases. He finds situations that can
+be reduced to the two- and three-person games he has solved already.
+Games between two pairs of players or a triplet versus a (losing)
+singleton, for instance, can be treated as if they were two-person
+zero-sum games. A ‘core’ coalition of two players trying to attract a
+third to form a winning team can be modelled as a three-player game. Von
+Neumann’s analysis of five-person games is even more limited. He is only
+able to discuss symmetric games: those where the payoff for a strategy
+depends only on the other strategies deployed and not who plays them.
+Symmetric games are important: they reflect social situations where
+everyone wants the same thing. (Tensions over water, for example, have
+led to international conflict – and cooperation.)60 But von Neumann can
+only describe two instances of the symmetric five-person game, where the
+balance of payoffs means that, to win, a player has to form a coalition
+with either one or two others.</p>
+<p>At last, von Neumann is able to begin his attack on n-person games –
+those with any number of players. ‘It is absolutely vital to get some
+insight into the conditions which prevail for the greater values of n,’
+he says, as ‘these are most important for the hoped for economic and
+sociological applications.’ He concedes, however, that ‘In the present
+state of things we cannot hope for anything systematic or
+exhaustive.’</p>
+<p>Von Neumann first looks at a subset of simple games which can be
+neatly split into separate, smaller games. Such ‘decomposable games’ are
+each played by a ‘self contained group of players, who neither
+influence, nor are influenced by, the others as far as the rules of the
+game are concerned’. He describes how to recognize games that can be
+broken down in this fashion and some of the coalitions that might form
+under these circumstances.</p>
+<p>Next, he tries to find a more general solution to the problem. He
+defines what game theorists today call the ‘stable set’: a group of
+solutions that cannot be trumped by any others. Each solution is a set
+of ‘side-payments’ made between coalition partners61 to ensure their
+loyalty. The coalition is stable because none of its members can cut a
+better deal. Von Neumann is able to show that some three-person games
+have solutions in the form of stable sets. As before, however, there are
+a multitude of possibilities with no mathematical criteria for choosing
+which one of these will actually be realized. Which solution ultimately
+wins is determined by prevailing ‘standards of behaviour’.</p>
+<p>So far, von Neumann has dealt only with games that are zero-sum. But
+life is rarely a game of total conflict. Economic growth is not
+zero-sum: the world is a more prosperous place now than it was 200 years
+ago. Often a situation really is win-win. Sometimes, everyone loses.
+‘Zero-sum games are to the theory of games what the twelve-bar blues is
+to jazz: a polar case, and a historical point of departure,’ says
+economist Michael Bacharach.62</p>
+<p>Von Neumann and Morgenstern knew they had to offer some way of
+tackling non-zero-sum games if their theory was to say anything useful
+about ‘economic behaviour’, as their book’s title promised. Towards the
+very end of Theory of Games, they do. The approach is something of a
+mathematical sleight-of-hand, lacking the rigour of von Neumann’s
+earlier treatment of two- and three-player zero-sum games. He introduces
+a passive ‘fictitious player’ whose only role in a game is to act as a
+kind of utility bank, losing the sum of whatever the other players win
+or winning what they lose. An n-person non-zero-sum game is transformed
+with the addition of this phantom into a zero-sum affair played by n+1
+participants, which can be solved by applying the machinery that has
+already been developed over hundreds of pages. Von Neumann is at last
+ready to bring game theory to bear on the simplest of economies.</p>
+<p>Contemporary models of the economy were rooted in the work of the
+French economist Léon Walras. Considered the father of general
+equilibrium theory, Walras developed his equations in the 1870s with the
+assumption of perfect competition. Under these idealized conditions,
+buyers and sellers are so numerous that no individual can by themselves
+affect the price of goods. The economy reaches equilibrium after prices
+fall or rise until supply meets demand or vice versa. The formation of a
+monopoly or oligopoly (a few sellers) is in Walrasian theory a temporary
+aberration that is eliminated in the long run by the magic of the
+market.63</p>
+<p>By the time von Neumann and Morgenstern embarked on their opus in the
+1940s, economists had begun to recognize that monopolistic competition
+was not the exception but the rule. In the mid-twentieth century, the
+Big Three or Four were the behemoths of the oil and car industries –
+Standard Oil, or Ford and General Motors. Today the monopolists are more
+likely to be drawn from the ranks of tech giants such as Facebook,
+Apple, Amazon or Google.</p>
+<p>Theory of Games illustrates why, without tough anti-trust laws and
+incessant vigilance, monopolies and oligopolies spring up like weeds. In
+a market dominated by one or a few big firms, each would naturally use
+its heft to maximize profits. Even with no active collusion, they push
+up prices for consumers as if they had formed one of von Neumann and
+Morgenstern’s coalitions. No additional assumptions were required to
+reproduce the phenomenon – von Neumann’s original axioms sufficed.</p>
+<p>The actual discussion of the economic applications of game theory in
+the book itself is brief and revolves around the results for
+non-zero-sum games of one, two and three players. For the one-person
+‘Robinson Crusoe’ case, the result is, as expected, a simple
+maximization of an individual’s gains, limited only by the available
+resources – a centrally planned communist economy. The two-player
+market, with a buyer and a seller, is known as a bilateral monopoly. The
+solution is in line with common sense. The agreed-on price for whatever
+is being sold will be somewhere between the maximum the buyer is willing
+to pay and the minimum price at which the seller will part with it.
+Where exactly in this interval the two parties agree to settle depends
+on ‘negotiating, bargaining, higgling, contracting and recontracting’
+before the transaction. On this matter, the Theory of Games is
+silent.</p>
+<p>There are too many possibilities for a comprehensive discussion of
+three-player markets, so von Neumann focuses on a scenario in which
+there are two buyers seeking to secure some indivisible commodity from a
+single seller. The most straightforward outcome is that the stronger
+buyer outbids his competitor, buying the goods for a price somewhat
+above whatever his competitor is willing or able to pay. However, von
+Neumann identifies another more interesting solution in which the two
+buyers form a coalition. Now together they can haggle with the seller,
+depressing the price to below the weaker buyer’s maximum price and
+perhaps as low as the absolute minimum the seller is willing to take.
+The pair can then divide up between themselves whatever the stronger
+buyer has saved.</p>
+<p>Von Neumann does not discuss in detail the related situation of two
+sellers and one buyer (a ‘monopsony’). Rather cheekily, he leaves the
+maths as an exercise for the reader. But by analogy with the case of two
+buyers, either the sellers compete and the buyer picks up the product
+cheaply (below the more expensive seller’s minimum price) or the sellers
+form a coalition, driving up the price until they hit the unfortunate
+buyer’s spending limit.</p>
+<p>The discussion of the one-, two- and three-player market games is
+more or less the sum total of the offerings to economists in Theory of
+Games – no more than a tantalizing hint of its potential. Luckily, game
+theory’s applications to the business world soon had an eloquent, if
+unlikely, champion in the form of the American business journalist John
+McDonald. An ardent Trotskyite, McDonald travelled to Mexico in 1937 to
+serve on his hero’s secretarial staff. In 1945, he joined Fortune
+magazine and wrote a string of books and articles popularizing game
+theory with the help of Theory of Games’ two authors.</p>
+<p>Perhaps because of his experience chronicling the clashes between the
+industry titans of capitalist America, McDonald appreciated how well the
+theory could model real economic interactions. ‘The importance of the
+three-person coalition game for economics is its dissection of the
+phenomenon of “oligopoly” and “monopolistic competition,” which has long
+baffled economic thought,’ he wrote in 1950. ’Unlike any others, von
+Neumann and Morgenstern build coalitions integrally into their
+theory.’64</p>
+<p>McDonald describes two grocers being undercut by a supermarket in
+game-theoretic terms:</p>
+<p>’The two grocers make a coalition against the consumer; they play a
+two-man game with each other which results in taking more money from the
+consumer. Along comes the supermarket offering prizes or payments to the
+consumer in the form of lower prices (based on higher output and lower
+costs). Supermarket and consumer make a coalition … against the grocer
+coalition. The supermarket receives payments in profits (from larger
+volume at lower prices for each consumer); the consumer receives
+payments in savings. But the game is not over when the first grocer
+coalition retires from the field. If the supermarket has other
+competitors, as it usually does, the consumer can maintain a strong
+position by threatening coalitions with those competitors. But if the
+supermarket and its competitors now combine, they could make additional
+gains through higher prices for a while at the consumer’s expense. The
+situation with which the game began would then be restored, to be upset,
+perhaps, by another newcomer.’65</p>
+<p>Von Neumann and Morgenstern’s Theory of Games and Economic Behavior
+appeared in 1944. The first edition promptly sold out – an article about
+the book on the front page of the New York Times and a dozen glowing
+reviews in prestigious journals turned the opus into an unlikely
+best-seller. ‘Ten more such books,’ declared one reviewer, ’and the
+progress of economics is assured.’66</p>
+<p>Despite the many plaudits, game theory did not immediately catch on
+with economists. The book was too mathematical. Even at Princeton, where
+the mathematics department quickly became a hotbed for research on the
+subject, the economics department was hostile. Personalities played a
+role. Von Neumann was much admired but, as a non-economist, he was an
+outsider. Morgenstern’s supercilious manner rubbed many people up the
+wrong way. ‘The economics department just hated Oskar,’ says economist
+Martin Shubik, who arrived at Princeton in 1949 expressly to study game
+theory, ‘not nearly just alone because they couldn’t understand what was
+going on, but there was a certain aristocratic touch to Oskar, and …
+that was an extra reason for the hate.’67 Economist Paul Samuelson, a
+future Nobel laureate, was watching from his berth at MIT. Morgenstern
+was ‘very Napoleonic’, he later told the historian Robert Leonard, given
+to making ‘great claims’ that he did not have the wherewithal to
+prove.68</p>
+<p>The main reason for the disdain, though, was that game theory had not
+yet proved its worth for dealing with economic questions. There were too
+many loose ends. Top of the list was von Neumann and Morgenstern’s
+‘cooperative’ solutions to games with more than two players. Theory of
+Games assumes that utility can be transferred seamlessly between players
+in a coalition. This was clearly not true if the ‘gains’ in question are
+not bundles of cash but troublesome even if they are – a ten-pound note
+is worth more utils to someone who is homeless than to a millionaire.
+Moreover, Theory of Games provides no method for calculating how much
+each player in a coalition should receive: what was a ‘fair’
+settlement?</p>
+<p>Second, von Neumann and Morgenstern’s ‘stable-set’ solution for the
+n-person game proved contentious. Did all multi-player games have a
+cluster of coalitions that could not be disrupted by a member finding a
+better deal? Von Neumann did not prove it. A quarter of a century after
+the publication of Theory of Games, mathematician William Lucas would
+find a ten-person game which had no stable sets at all.69</p>
+<p>Many also balked at von Neumann’s approach to non-zero-sum games. The
+use of a fictitious player, notes mathematician Gerald Thompson, ‘helped
+but did not suffice for a completely adequate treatment of the
+non-zero-sum case. This is unfortunate,’ he adds, ’because such games
+are the most likely to be found useful in practice.’70</p>
+<p>Von Neumann’s biggest blind spot proved to be his failure to consider
+games in which coalitions were either forbidden or players could not, or
+simply did not want to, team up. As game theory gained a reputation for
+a relentless focus on cut-throat competition between calculating
+individuals, its progenitor did too. Yet the idea that anyone would
+choose to go it alone when cooperation produced better results was
+foreign to von Neumann’s central-European temperament. He did not think
+that was the way the world worked. ‘To von Neumann,’ says Leonard, ‘the
+formation of alliances and coalitions was sine qua non in any theory of
+social organisation.’</p>
+<p>Theory of Games was not the complete guide to strategic behaviour
+that von Neumann and Morgenstern hoped. The two-person zero-sum game,
+perhaps the most elegant and immediately applicable part of the book,
+was rooted in von Neumann’s minimax theorem, first developed nearly
+twenty years earlier. Non-zero-sum games with an arbitrary number of
+players were a work in progress. However, von Neumann’s revolutionary
+work on utility, together with the rigorous description of games and
+their representations in extensive and normal form, would be the bedrock
+on which other talented mathematicians would soon build. A theory that
+sparkled with von Neumann’s stardust would prove irresistible to some of
+the keenest minds of a new generation such as John Nash, Lloyd Shapley,
+David Gale and others. By the 1960s, their work would open the
+floodgates in economics and the wider social sciences.</p>
+<p>In 1994, fifty years after the publication of von Neumann and
+Morgenstern’s Theory of Games and Economic Behavior, the committee
+tasked with choosing the winner of the Nobel Prize in the economic
+sciences were faced with a tricky decision.71 They agreed that the award
+should go to a game theorist to mark that canonical book’s anniversary,
+but with both its authors long dead, they were split over who should
+win. At the last minute, Nash who had recently recovered from decades of
+mental illness, was awarded the prize with two other game theorists,
+Reinhard Selten and John Harsanyi.</p>
+<p>Game theory quickly proved itself worthy of the accolade in
+spectacular style. The same year the three laureates would receive their
+gold medals from the king of Sweden, the US government was preparing to
+auction bands of the radio spectrum to telecoms firms. Thousands of
+licences worth billions of dollars were at stake. Many past sell-offs
+had flopped.72 In New Zealand, a botched ‘second-price’ auction, in
+which the winner only pays the second-highest bid, resulted in a firm
+that bid NZ million paying NZ,000; and a university student picking up a
+licence to run a television network for a small city for nothing –
+because no one else had bid.</p>
+<p>Under pressure to avoid such pitfalls, the Federal Communications
+Commission (FCC) asked for proposals and adopted a system designed by
+game theorists including Paul Milgrom and Robert Wilson. Under the rules
+of the ‘simultaneous ascending auction’ they devised, several licences
+go up for sale at once, and bidders can bid for any they like.73 The
+whole, painstakingly designed edifice rested on the non-cooperative game
+theory advanced by the three Nobel laureates of that year. And it was a
+huge success.</p>
+<p>Ten licences for paging services were sold by auction in July and
+raised 17 million. The following year, a new round of auctions for
+ninety-nine communications licences, hailed by the New York Times as
+‘The Greatest Auction Ever’, generated billion. By the end of 1997,
+insubstantial airwaves had netted a very tangible 0 billion for the US
+government – more than twice their estimated worth.74 Other countries
+soon followed the American example. In 2020, just over a quarter of a
+century after the first US spectrum auctions took place, Milgrom and
+Wilson would share the Nobel prize themselves.</p>
+<p>A deluge of Nobels would go to game theorists after Nash, Selten and
+Harsanyi. Thomas Schelling and Robert Aumann picked up the prize in 2005
+for their work on conflict and cooperation. In 2012, the
+eighty-nine-year-old Shapley, who advanced cooperative game theory, got
+the call from the Nobel committee – and told them he ‘never, never in my
+life took a course in economics’. His co-winner, Alvin Roth, had used
+the matchmaking algorithm Shapley helped design to pair junior doctors
+with hospitals, students with schools – and kidney donors with
+patients.</p>
+<p>In 2009, Elinor Ostrom became the first woman to win the economics
+Nobel.75 She had travelled far and wide to apply game theoretic analyses
+to the governance of the ‘commons’ – resources used by many people that
+may be depleted by their collective actions.76 Ostrom described how
+locals invented ways to protect such resources. In Nepal, for instance,
+she found that cattle belonging to farmers who had failed to follow
+rules for water usage were interned in a ‘cow jail’ until a fine was
+paid to secure their release.77</p>
+<p>Questioning some of game theory’s fundamental precepts, as Ostrom
+did, has produced rich insights. Another economics Nobel laureate,
+psychologist Daniel Kahneman, challenged game theory’s assumption that
+humans are entirely rational and had preferences and tastes that never
+changed. An admirer of von Neumann, ‘one of the giant intellectual
+figures of the twentieth century’, Kahneman and his close collaborator,
+Amos Tversky, studied how real people actually make decisions and
+devised their own ‘prospect theory’ to explain findings that ran counter
+to some of utility theory’s predictions.78</p>
+<p>Jean Tirole, the 2014 Nobel winner, used game theory to analyse
+industries dominated by a few powerful companies – an increasingly
+pertinent topic in the Internet economy. While economists had
+well-developed theories for markets with lots of competing firms and for
+monopolies, the theory underpinning how oligopolies work was sketchy.
+Tirole provided a framework for understanding – and regulating – these
+sorts of markets: think Google, with its dominant share of the
+Internet-search advertising market, or Amazon, responsible for nearly
+half of all sales made on the Internet in America.</p>
+<p>Tech firms themselves have employed leading game theorists to help
+design online advertising marketplaces, bidding systems, product-ranking
+algorithms – and ways to stay ahead of regulators.79 The most useful –
+and profitable – area of application has been in the realm of auction
+design – specifically those that determine the price of keywords used to
+place ads in search results.80 Keyword auctions are now responsible for
+a large chunk of income for a swathe of Internet companies – making
+billions for Google, as well as other firms better known for selling
+goods rather than ads including Amazon, Apple and Alibaba. Game
+theorists have since been drawn into every corner of Internet commerce,
+from pricing cloud computing services to taxi rides, and the design of
+addictive reward and ratings systems that keep users coming back for
+more.</p>
+<p>The work of Shapley, Nash and others propelled the field into
+surprising areas. Perhaps the most unexpected area of application was to
+animal behaviour, where game theory helped biologists to understand how
+cooperation might evolve in nature, famously ‘red in tooth and claw’.
+One trailblazer was English biologist William D. Hamilton, who first
+came across von Neumann and Morgenstern’s Theory of Games and Economic
+Behavior as an undergraduate at the University of Cambridge in the late
+1950s. ‘The idea of … a biological version of von Neumann’s game theory
+had crossed my mind as soon as I read his earliest account,’ he wrote
+later.81 Hamilton would, among other contributions to the field, produce
+a mathematical model of altruism based on the degree of relatedness
+(kinship) between different organisms. He showed that genes for
+self-sacrificing behaviours would spread as long as they benefited blood
+relatives (who were also likely to carry the same genes). Hamilton’s
+theory, now known as ‘inclusive fitness’, was popularized by Richard
+Dawkins in The Selfish Gene.</p>
+<p>Others took Hamilton’s work forward, including George Price, a
+chemist who worked on the Manhattan Project before moving to Britain and
+making some decisive contributions to evolutionary theory.82 First,
+Price wrote an equation that extended Hamilton’s ideas to include all
+evolutionary change – not just traits that benefit family members. This
+elegant mathematical interpretation of natural selection is now known as
+the Price Equation. Next, Price worked with the British aeronautical
+engineer-turned-biologist John Maynard Smith, accounting for many
+behaviours observed in the natural world by reframing them as ‘games’ or
+contests between members of a population of animals. They introduced the
+concept of an ‘evolutionarily stable strategy’, which explains why
+different proportions of animals in a population might have different
+characteristics.</p>
+<p>They illustrated this with the Hawk-Dove game: ‘hawks’ are
+unfailingly aggressive, and ‘doves’ never fight. A population solely
+composed of doves will quickly be driven to extinction by the appearance
+of a single hawk in its midst, as the hawk monopolizes food and
+resources by driving away the peaceable doves. On the other hand, a
+population comprised only of belligerent hawks would be susceptible to
+the appearance of a dove – as the dove never fights, it is never
+injured, so stays in a better condition to find resources. The upshot is
+that a certain mix of the two strategies – some percentage of hawks and
+some of doves – is stable, ‘fixed’ in place by natural selection. A
+striking real-world example is Onthophagus Taurus, a species of dung
+beetle in which there are ‘major’ males, which have large horns and
+fight with each other for access to females, and ‘minor’ males, which
+are weedy and hornless and can sometimes sneak past the fighting larger
+males to breed with females.</p>
+<p>Price became so appalled by the idea that altruistic behaviour could
+be adequately explained by selfishness, rather than by the existence of
+some nobler motivation, that he took to performing random acts of
+kindness in a bid to convince himself he was mistaken. He ultimately
+became so depressed that, in 1975, he ended his own life by slitting his
+carotid artery with a pair of nail scissors.</p>
+<p>Price, Hamilton and Maynard Smith had shown how altruistic behaviours
+could evolve and become ‘fixed’ in populations if their beneficiaries
+were related. But could cooperation ever thrive between unrelated
+individuals? Computers, biology and game theory came together to show
+that they could.</p>
+<p>Hamilton moved to the University of Michigan from Imperial College
+London in 1978. A couple of years later, he and Michigan professor of
+political science Robert Axelrod began to invite academics – including a
+number of game theorists – to submit strategies for a computer game. In
+each round, one strategy was pitted against another in a series of 200
+prisoner’s dilemmas. The logical outcome of a prisoner’s dilemma is a
+bad deal for everyone. In the context of evolution, this might on the
+face of it suggest that, in interactions with others, animals should
+behave completely selfishly to short-sightedly maximize their own gains
+– even when cooperating would improve everyone’s lot, including their
+own, in the longer term. But in real life this does not always happen,
+and Axelrod realized that a one-off prisoner’s dilemma did not reflect
+the fact that the same two animals might meet many times. Hence the
+tournament: would the most selfish strategies come out on top? They did
+not. The winning strategy, called ‘Tit-for-Tat’, came from game theorist
+Anatol Rapoport. It was incredibly simple: cooperating by default but
+behaving selfishly when the opponent did. Axelrod’s game had illustrated
+that cooperation might develop even if animals were evolutionarily
+inclined to act purely in their own self-interest.</p>
+<p>Axelrod and Hamilton’s work spawned what Dawkins has called ‘a whole
+new research industry’. Hundreds of papers followed. The mathematics of
+evolutionary game theory, in which the ‘rational players’ of von
+Neumann’s game theory are replaced by evolutionary strategies and
+natural selection, has since been applied more widely and
+controversially to explain various social interactions between humans,
+from the different mating strategies of males and females to the
+evolution of language.</p>
+<p>‘That one can use the same set of tools to analyse a game of tennis,
+the decision of when to run for office, predator–prey relationships, how
+much to trust a stranger, and how much to contribute to a public good
+makes game theory one of the most important analytic tools available to
+all of the social sciences,’ noted Ostrom in 2012.83 Ostrom’s list is
+missing one of the earliest applications of game theory, one with which
+it remains practically synonymous even today. While economists were
+still scratching their heads over von Neumann and Morgenstern’s tome,
+the US military quickly saw its worth for honing nuclear strategy. Much
+of that honing would be done at the RAND Corporation, a global policy
+think tank based a block from the beach in Santa Monica, California,
+that would quickly become a veritable Who’s Who of game theorists
+charged with ‘thinking about the unthinkable’.</p>
+<h6 id="阅读日期-2027年01月09日-2027年01月09日-共-1-天">阅读日期：
+2027年01月09日-2027年01月09日 共： 1 天</h6>
+<script src="https://giscus.app/client.js"
+        data-repo="hbaolong/hbaolong.github.io"
+        data-repo-id="R_kgDOLetDQg"
+        data-category="General"
+        data-category-id="DIC_kwDOLetDQs4CfLEl"
+        data-mapping="url"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="1"
+        data-input-position="top"
+        data-theme="preferred_color_scheme"
+        data-lang="zh-CN"
+        crossorigin="anonymous"
+        async>
+</script>
+<script src="https://giscus.app/client.js"
+        data-repo="hbaolong/hbaolong.github.io"
+        data-repo-id="R_kgDOLetDQg"
+        data-category="General"
+        data-category-id="DIC_kwDOLetDQs4CfLEl"
+        data-mapping="url"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="1"
+        data-input-position="top"
+        data-theme="preferred_color_scheme"
+        data-lang="zh-CN"
+        crossorigin="anonymous"
+        async>
+</script>
+</body>
+</html>
